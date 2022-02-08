@@ -1,5 +1,9 @@
+<!--// 
+j dark mode notepad++ udl 
+https://github.com/bakerjd99/jacks/tree/master/configs
+//-->
 <NotepadPlus>
-    <UserLang name="J" ext="ijs" udlVersion="2.1">
+    <UserLang name="J (lightmode)" ext="ijs" udlVersion="2.1">
         <Settings>
             <Global caseIgnored="yes" allowFoldOfComments="no" foldCompact="no" forcePureLC="0" decimalSeparator="0" />
             <Prefix Keywords1="yes" Keywords2="no" Keywords3="no" Keywords4="no" Keywords5="no" Keywords6="no" Keywords7="no" Keywords8="no" />
